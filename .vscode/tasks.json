@@ -1,0 +1,22 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Собрать APK (debug)",
+      "type": "shell",
+      "command": ".\\gradlew.bat assembleDebug",
+      "linux": { "command": "./gradlew assembleDebug" },
+      "osx": { "command": "./gradlew assembleDebug" },
+      "group": { "kind": "build", "isDefault": true },
+      "problemMatcher": []
+    },
+    {
+      "label": "Установить на эмулятор/телефон",
+      "type": "shell",
+      "command": ".\\gradlew.bat installDebug",
+      "linux": { "command": "./gradlew installDebug" },
+      "osx": { "command": "./gradlew installDebug" },
+      "problemMatcher": []
+    }
+  ]
+}
